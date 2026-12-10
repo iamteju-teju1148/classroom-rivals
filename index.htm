@@ -1,0 +1,145 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLASSROOM RIVALS</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#070d1b;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ padding:22px 7%;display:flex;
+ justify-content:space-between;align-items:center;
+ border-bottom:1px solid #1b3153;
+}
+.logo{font-size:23px;font-weight:900;color:#36cfff}
+nav a{color:white;text-decoration:none;margin-left:20px}
+.hero{
+ text-align:center;padding:85px 20px 65px;
+ background:radial-gradient(ellipse at top,#123b70,#070d1b 70%);
+}
+.hero h1{font-size:clamp(38px,8vw,72px);margin:0}
+.hero h1 span{color:#35cfff}
+.hero p{color:#b6c8e0;font-size:17px}
+.btn{
+ display:inline-block;background:#16baf2;color:#06101d;
+ padding:14px 24px;border-radius:8px;
+ text-decoration:none;font-weight:bold;border:0;
+ cursor:pointer;margin-top:12px;
+}
+section{padding:45px 7%;max-width:1100px;margin:auto}
+h2{color:#39cfff}
+.game{
+ background:#101d32;border:1px solid #24466c;
+ padding:25px;border-radius:14px;
+ display:flex;justify-content:space-between;
+ align-items:center;gap:20px;flex-wrap:wrap;
+}
+.game p,.muted{color:#b6c8e0}
+.tag{
+ color:#45d6ff;border:1px solid #2679a7;
+ padding:5px 10px;border-radius:20px;font-size:12px;
+}
+input,textarea{
+ width:100%;padding:13px;margin:8px 0 16px;
+ border-radius:7px;border:1px solid #315071;
+ background:#0b1628;color:white;font-size:15px;
+}
+label{font-weight:bold}
+form{max-width:600px}
+footer{text-align:center;padding:30px;color:#8298b5}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">⚡ CLASSROOM RIVALS</div>
+ <nav>
+  <a href="#games">Games</a>
+  <a href="#submit">Submit</a>
+ </nav>
+</header>
+
+<div class="hero">
+ <h1>ENTER THE <span>ARENA</span></h1>
+ <p>PLAY • COMPETE • CONQUER</p>
+ <p>Your next gaming challenge starts here.</p>
+ <a class="btn" href="#games">EXPLORE GAMES</a>
+</div>
+
+<section id="games">
+ <h2>🎮 GAME ARENA</h2>
+ <p class="muted">Choose your game and jump into the action.</p>
+
+ <div class="game">
+  <div>
+   <span class="tag">FEATURED GAME</span>
+   <h3>RIVALS ARENA</h3>
+   <p>Enter the arena and test your skills!</p>
+  </div>
+  <a class="btn" href="rivals-arena.html">PLAY NOW →</a>
+ </div>
+</section>
+
+<section id="submit">
+ <h2>🚀 SUBMIT A GAME</h2>
+ <p class="muted">
+ Have a game to recommend? Send it for review.
+ Approved games can be added to the arena.
+ </p>
+
+ <form id="submission">
+  <label>Game name</label>
+  <input id="gameName" required placeholder="Enter game name">
+
+  <label>Game link</label>
+  <input id="gameLink" type="url" required placeholder="https://example.com">
+
+  <label>Tell us about the game</label>
+  <textarea id="gameDescription" rows="4"
+   placeholder="What makes this game fun?"></textarea>
+
+  <button class="btn" type="submit">SEND FOR REVIEW →</button>
+ </form>
+ <p class="muted">Submissions are suggestions, not automatic publications.</p>
+</section>
+
+<section>
+ <h2>🏆 HOW IT WORKS</h2>
+ <p>01 — Discover games.</p>
+ <p>02 — Play and compete.</p>
+ <p>03 — Submit games for review.</p>
+ <p>04 — The owner reviews suggestions before adding games.</p>
+</section>
+
+<footer>
+ CLASSROOM RIVALS © 2026<br>
+ PLAY • COMPETE • CONQUER
+</footer>
+
+<script>
+document.getElementById("submission").addEventListener("submit",function(e){
+ e.preventDefault();
+
+ const name=document.getElementById("gameName").value;
+ const link=document.getElementById("gameLink").value;
+ const description=document.getElementById("gameDescription").value;
+
+ const title="Game submission: "+name;
+ const body="Game name: "+name+
+ "\nGame link: "+link+
+ "\nDescription: "+description+
+ "\n\nPlease review this game before publication.";
+
+ const url="https://github.com/iamteju-teju1148/classroom-rivals/issues/new?"+
+ "title="+encodeURIComponent(title)+
+ "&body="+encodeURIComponent(body);
+
+ window.open(url,"_blank");
+});
+</script>
+
+</body>
+</html>
