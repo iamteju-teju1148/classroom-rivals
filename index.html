@@ -1,58 +1,160 @@
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
- <meta name="google-site-verification" content="LR1407CNHu50Yp1xUYGrPns2rETUfdvezAPjUNWdwiI" />
 <meta charset="UTF-8">
+<meta name="google-site-verification" content="LR1407CNHu50Yp1xUYGrPns2rETUfdvezAPjUNWdwiI">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CLASSROOM RIVALS</title>
+
+<title>CLASSROOM RIVALS | Play Compete Conquer</title>
+<meta name="description" content="Discover games, enter the arena and play at CLASSROOM RIVALS. Explore our gaming library and submit games for review.">
+<meta name="theme-color" content="#070d1b">
+
 <style>
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{
- margin:0;background:#070d1b;color:white;
+ margin:0;
+ background:#070d1b;
+ color:#fff;
  font-family:Arial,sans-serif;
 }
 header{
- padding:22px 7%;display:flex;
- justify-content:space-between;align-items:center;
+ padding:20px 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
  border-bottom:1px solid #1b3153;
+ position:sticky;
+ top:0;
+ background:#070d1bf2;
+ z-index:10;
 }
-.logo{font-size:23px;font-weight:900;color:#36cfff}
-nav a{color:white;text-decoration:none;margin-left:20px}
+.logo{
+ font-size:22px;
+ font-weight:900;
+ color:#36cfff;
+}
+nav a{
+ color:#dcecff;
+ text-decoration:none;
+ margin-left:20px;
+ font-size:14px;
+}
+nav a:hover{color:#36cfff}
 .hero{
- text-align:center;padding:85px 20px 65px;
- background:radial-gradient(ellipse at top,#123b70,#070d1b 70%);
+ text-align:center;
+ padding:90px 20px 75px;
+ background:radial-gradient(ellipse at top,#123b70,#070d1b 72%);
 }
-.hero h1{font-size:clamp(38px,8vw,72px);margin:0}
+.hero h1{
+ font-size:clamp(40px,8vw,76px);
+ margin:0;
+ font-weight:900;
+}
 .hero h1 span{color:#35cfff}
-.hero p{color:#b6c8e0;font-size:17px}
+.hero p{
+ color:#b6c8e0;
+ font-size:17px;
+ line-height:1.6;
+}
 .btn{
- display:inline-block;background:#16baf2;color:#06101d;
- padding:14px 24px;border-radius:8px;
- text-decoration:none;font-weight:bold;border:0;
- cursor:pointer;margin-top:12px;
+ display:inline-block;
+ background:#16baf2;
+ color:#06101d;
+ padding:14px 23px;
+ border-radius:8px;
+ text-decoration:none;
+ font-weight:bold;
+ border:0;
+ cursor:pointer;
+ margin-top:12px;
 }
-section{padding:45px 7%;max-width:1100px;margin:auto}
-h2{color:#39cfff}
-.game{
- background:#101d32;border:1px solid #24466c;
- padding:25px;border-radius:14px;
- display:flex;justify-content:space-between;
- align-items:center;gap:20px;flex-wrap:wrap;
+.btn:hover{
+ background:#73e1ff;
+ transform:translateY(-2px);
 }
-.game p,.muted{color:#b6c8e0}
+section{
+ padding:55px 7%;
+ max-width:1200px;
+ margin:auto;
+}
+h2{color:#39cfff;font-size:27px}
+.muted{color:#a9bdd6;line-height:1.6}
+.game-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+ gap:22px;
+ margin-top:28px;
+}
+.game-card{
+ background:#101d32;
+ border:1px solid #24466c;
+ border-radius:15px;
+ overflow:hidden;
+ transition:.2s;
+}
+.game-card:hover{
+ transform:translateY(-5px);
+ border-color:#35cfff;
+ box-shadow:0 8px 30px #007bff25;
+}
+.game-art{
+ height:175px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ background:radial-gradient(circle at center,#15558c,#101d32 72%);
+ font-size:65px;
+}
+.game-info{padding:22px}
+.game-info h3{margin:12px 0 8px}
+.game-info p{
+ color:#a9bdd6;
+ line-height:1.5;
+ font-size:14px;
+}
 .tag{
- color:#45d6ff;border:1px solid #2679a7;
- padding:5px 10px;border-radius:20px;font-size:12px;
+ display:inline-block;
+ color:#45d6ff;
+ border:1px solid #2679a7;
+ padding:6px 10px;
+ border-radius:20px;
+ font-size:11px;
+ font-weight:bold;
 }
+.coming{
+ opacity:.75;
+ border-style:dashed;
+}
+form{max-width:600px}
 input,textarea{
- width:100%;padding:13px;margin:8px 0 16px;
- border-radius:7px;border:1px solid #315071;
- background:#0b1628;color:white;font-size:15px;
+ width:100%;
+ padding:13px;
+ margin:8px 0 18px;
+ border-radius:7px;
+ border:1px solid #315071;
+ background:#0b1628;
+ color:white;
+ font-size:15px;
 }
 label{font-weight:bold}
-form{max-width:600px}
-footer{text-align:center;padding:30px;color:#8298b5}
+footer{
+ text-align:center;
+ padding:35px;
+ color:#8298b5;
+ border-top:1px solid #1b3153;
+ line-height:1.8;
+}
+@media(max-width:600px){
+ header{padding:17px 5%;flex-wrap:wrap;gap:15px}
+ nav a{margin-left:12px;font-size:13px}
+ section{padding:40px 5%}
+ .hero{padding:70px 15px}
+}
 </style>
 </head>
+
 <body>
 
 <header>
@@ -67,69 +169,105 @@ footer{text-align:center;padding:30px;color:#8298b5}
  <h1>ENTER THE <span>ARENA</span></h1>
  <p>PLAY • COMPETE • CONQUER</p>
  <p>Your next gaming challenge starts here.</p>
- <a class="btn" href="#games">EXPLORE GAMES</a>
+ <a class="btn" href="#games">EXPLORE GAMES →</a>
 </div>
 
 <section id="games">
  <h2>🎮 GAME ARENA</h2>
- <p class="muted">Choose your game and jump into the action.</p>
+ <p class="muted">
+ Discover games, explore the library and enter the action.
+ </p>
 
- <div class="game">
-  <div>
-   <span class="tag">FEATURED GAME</span>
-   <h3>RIVALS ARENA</h3>
-   <p>Enter the arena and test your skills!</p>
-  </div>
-  <a class="btn" href="rivals-arena.html">PLAY NOW →</a>
+ <div class="game-grid">
+
+  <article class="game-card">
+   <div class="game-art">⚔️</div>
+   <div class="game-info">
+    <span class="tag">FEATURED • ACTION</span>
+    <h3>RIVALS ARENA</h3>
+    <p>Enter the arena and test your skills in your original CLASSROOM RIVALS game.</p>
+    <a class="btn" href="rivals-arena.html">PLAY NOW →</a>
+   </div>
+  </article>
+
+  <article class="game-card coming">
+   <div class="game-art">🎮</div>
+   <div class="game-info">
+    <span class="tag">COMING SOON</span>
+    <h3>MORE GAMES</h3>
+    <p>New games will appear here after they have been reviewed and approved.</p>
+   </div>
+  </article>
+
  </div>
 </section>
 
 <section id="submit">
  <h2>🚀 SUBMIT A GAME</h2>
  <p class="muted">
- Have a game to recommend? Send it for review.
- Approved games can be added to the arena.
+ Know a great game? Recommend it to CLASSROOM RIVALS.
+ Every submission is reviewed before it can be published.
  </p>
 
  <form id="submission">
-  <label>Game name</label>
-  <input id="gameName" required placeholder="Enter game name">
+  <label for="gameName">Game name</label>
+  <input id="gameName" maxlength="80" required
+   placeholder="Enter game name">
 
-  <label>Game link</label>
-  <input id="gameLink" type="url" required placeholder="https://example.com">
+  <label for="gameLink">Game link</label>
+  <input id="gameLink" type="url" required
+   placeholder="https://example.com">
 
-  <label>Tell us about the game</label>
-  <textarea id="gameDescription" rows="4"
-   placeholder="What makes this game fun?"></textarea>
+  <label for="gameDescription">Game description</label>
+  <textarea id="gameDescription" rows="4" maxlength="500"
+   placeholder="Tell us about the game"></textarea>
 
   <button class="btn" type="submit">SEND FOR REVIEW →</button>
  </form>
- <p class="muted">Submissions are suggestions, not automatic publications.</p>
+ <p class="muted">
+ Submitting a game does not automatically publish it.
+ The owner must review and approve it first.
+ </p>
 </section>
 
 <section>
  <h2>🏆 HOW IT WORKS</h2>
- <p>01 — Discover games.</p>
- <p>02 — Play and compete.</p>
- <p>03 — Submit games for review.</p>
- <p>04 — The owner reviews suggestions before adding games.</p>
+ <p class="muted">01 — Discover games in the library.</p>
+ <p class="muted">02 — Choose a game and play.</p>
+ <p class="muted">03 — Submit games you recommend.</p>
+ <p class="muted">04 — The owner reviews submissions before publication.</p>
 </section>
 
 <footer>
- CLASSROOM RIVALS © 2026<br>
- PLAY • COMPETE • CONQUER
+ <strong>⚡ CLASSROOM RIVALS</strong><br>
+ PLAY • COMPETE • CONQUER<br>
+ © 2026 CLASSROOM RIVALS
 </footer>
 
 <script>
 document.getElementById("submission").addEventListener("submit",function(e){
  e.preventDefault();
 
- const name=document.getElementById("gameName").value;
- const link=document.getElementById("gameLink").value;
- const description=document.getElementById("gameDescription").value;
+ const name=document.getElementById("gameName").value.trim();
+ const link=document.getElementById("gameLink").value.trim();
+ const description=document.getElementById("gameDescription").value.trim();
+
+ let parsedLink;
+ try{
+  parsedLink=new URL(link);
+ }catch(error){
+  alert("Please enter a valid game link.");
+  return;
+ }
+
+ if(parsedLink.protocol!=="https:" && parsedLink.protocol!=="http:"){
+  alert("Please use a valid website link.");
+  return;
+ }
 
  const title="Game submission: "+name;
- const body="Game name: "+name+
+ const body=
+ "Game name: "+name+
  "\nGame link: "+link+
  "\nDescription: "+description+
  "\n\nPlease review this game before publication.";
@@ -138,7 +276,7 @@ document.getElementById("submission").addEventListener("submit",function(e){
  "title="+encodeURIComponent(title)+
  "&body="+encodeURIComponent(body);
 
- window.open(url,"_blank");
+ window.open(url,"_blank","noopener");
 });
 </script>
 
